@@ -1,0 +1,11 @@
+name = "schedule-9a-telegram"
+main = "worker.js"
+compatibility_date = "2026-12-14"
+
+[[kv_namespaces]]
+binding = "MESSAGES"
+id = "PASTE_YOUR_CLOUDFLARE_KV_NAMESPACE_ID_HERE"
+
+# Set secrets in Cloudflare dashboard or with:
+# npx wrangler secret put TELEGRAM_WEBHOOK_SECRET
+# Never put your Telegram bot token in this file or in GitHub.
